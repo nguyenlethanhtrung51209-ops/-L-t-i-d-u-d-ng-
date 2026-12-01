@@ -1,0 +1,185 @@
+<!DOCTYPE html>
+<html lang="vi">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<meta name="theme-color" content="#203c35">
+<title>Đà Lạt — Cẩm nang chuyến đi</title>
+<style>
+:root{--pine:#203c35;--pine2:#31564a;--sage:#dce8d9;--cream:#f7f4ec;--paper:#fffdf8;--gold:#d6a75c;--ink:#24322d;--muted:#6e7a72;--line:#e5e6dc;--rose:#d98f80}
+*{box-sizing:border-box}html{scroll-behavior:smooth}body{margin:0;background:var(--cream);color:var(--ink);font-family:Inter,-apple-system,BlinkMacSystemFont,"Segoe UI",Roboto,Arial,sans-serif;line-height:1.6}a{color:inherit;text-decoration:none}button,input{font:inherit}.wrap{width:min(1120px,92%);margin:auto}
+nav{height:76px;display:flex;align-items:center;justify-content:space-between;gap:20px}.brand{font-family:Georgia,serif;font-size:1.35rem;font-weight:700;color:var(--pine);letter-spacing:.2px}.brand span{color:var(--gold)}.navlinks{display:flex;gap:25px;font-size:.9rem;color:#52645b}.navlinks a:hover{color:var(--pine)}.navbtn{background:var(--pine);color:white;padding:10px 17px;border-radius:999px;font-size:.88rem}
+.hero{position:relative;overflow:hidden;border-radius:30px;min-height:520px;display:flex;align-items:flex-end;background:linear-gradient(90deg,rgba(17,40,33,.78),rgba(17,40,33,.15)),linear-gradient(0deg,rgba(15,31,26,.42),transparent 70%),url('https://images.unsplash.com/photo-1519681393784-d120267933ba?auto=format&fit=crop&w=2000&q=85') center 48%/cover;box-shadow:0 20px 60px #263c3020}
+.hero:after{content:"";position:absolute;width:300px;height:300px;border:1px solid #ffffff40;border-radius:50%;right:-80px;top:-100px;box-shadow:0 0 0 35px #ffffff0c,0 0 0 70px #ffffff0a}
+.hero-content{position:relative;z-index:1;color:#fff;padding:55px;max-width:720px}.eyebrow{font-size:.76rem;text-transform:uppercase;letter-spacing:2.5px;font-weight:700;color:#e9c88d}.hero h1{font-family:Georgia,"Times New Roman",serif;font-weight:500;font-size:clamp(2.7rem,6vw,5.2rem);line-height:1.02;margin:16px 0}.hero p{font-size:1.05rem;max-width:560px;color:#f2f4ef}.hero-actions{display:flex;flex-wrap:wrap;gap:12px;margin-top:25px}.btn{border:0;border-radius:999px;padding:13px 20px;cursor:pointer;font-weight:650;display:inline-flex;align-items:center;justify-content:center;gap:8px;transition:.2s}.btn:hover{transform:translateY(-2px)}.btn-light{background:#fff;color:var(--pine)}.btn-glass{border:1px solid #ffffff80;color:white;background:#ffffff16}
+.quickfacts{display:grid;grid-template-columns:repeat(4,1fr);gap:12px;margin:22px 0 62px}.fact{background:var(--paper);border:1px solid var(--line);border-radius:17px;padding:18px 19px}.fact .icon{font-size:1.3rem}.fact strong{display:block;font-size:.94rem;margin:6px 0 2px}.fact small{color:var(--muted);font-size:.82rem}
+section{padding:0 0 64px;scroll-margin-top:24px}.section-head{display:flex;align-items:end;justify-content:space-between;gap:20px;margin-bottom:24px}.kicker{color:#9b7540;text-transform:uppercase;letter-spacing:2px;font-size:.72rem;font-weight:800}.section-head h2{font-family:Georgia,serif;font-weight:500;font-size:clamp(2rem,4vw,3rem);line-height:1.1;color:var(--pine);margin:8px 0 0}.section-head p{max-width:450px;color:var(--muted);margin:0;font-size:.92rem}
+.grid2{display:grid;grid-template-columns:1fr 1fr;gap:20px}.card{background:var(--paper);border:1px solid var(--line);border-radius:22px;padding:25px}.card h3{margin:0 0 8px;color:var(--pine);font-size:1.14rem}.card p{margin:0;color:var(--muted);font-size:.92rem}.check-progress{height:7px;background:#e9ece3;border-radius:20px;overflow:hidden;margin:14px 0 8px}.check-progress div{height:100%;width:0;background:var(--pine2);transition:width .2s}.progress-line{display:flex;justify-content:space-between;font-size:.8rem;color:var(--muted)}
+.checklist{display:grid;gap:0;margin-top:12px}.checkrow{display:flex;gap:12px;align-items:flex-start;padding:12px 0;border-bottom:1px solid #ecece5;cursor:pointer}.checkrow:last-child{border-bottom:0}.checkrow input{accent-color:var(--pine2);width:18px;height:18px;margin-top:4px;flex-shrink:0}.checkrow b{display:block;font-size:.93rem;font-weight:650}.checkrow small{display:block;color:var(--muted);font-size:.82rem}.checkrow:has(input:checked) b{text-decoration:line-through;color:#879188}
+.note{background:#edf2e8;border-radius:14px;padding:14px 16px;font-size:.85rem;color:#40564a;margin-top:14px}.note strong{color:var(--pine)}
+.timeline{display:grid;grid-template-columns:repeat(3,1fr);gap:15px}.day{background:var(--paper);border:1px solid var(--line);border-radius:20px;overflow:hidden}.daytop{background:var(--pine);color:white;padding:17px 20px}.daytop small{color:#d8c49d;text-transform:uppercase;letter-spacing:1.5px;font-size:.7rem}.daytop h3{margin:3px 0 0;font-family:Georgia,serif;font-size:1.4rem;font-weight:500}.daybody{padding:19px}.stop{display:grid;grid-template-columns:58px 1fr;gap:10px;padding:0 0 15px;margin-bottom:15px;border-bottom:1px dashed #dfe2d7}.stop:last-child{padding:0;margin:0;border:0}.time{font-size:.76rem;font-weight:800;color:#a17a40;padding-top:3px}.stop b{font-size:.9rem;display:block}.stop p{font-size:.82rem;color:var(--muted);margin:3px 0 0}
+.budget{display:grid;grid-template-columns:1.05fr .95fr;gap:20px}.budgetbox{background:var(--pine);color:white;border-radius:22px;padding:28px}.budgetbox h3{font-family:Georgia,serif;font-size:1.7rem;font-weight:500;margin:0 0 6px}.budgetbox p{color:#d2ded4;margin:0 0 20px;font-size:.9rem}.budgetrows{display:grid;gap:12px}.budgetrow{display:flex;justify-content:space-between;gap:14px;padding-bottom:10px;border-bottom:1px solid #ffffff25;font-size:.9rem}.budgetrow span:last-child{font-weight:700;white-space:nowrap}.budgettotal{display:flex;justify-content:space-between;align-items:center;padding-top:18px;font-weight:700}.budgettotal strong{font-size:1.5rem;color:#f1cd8b}.budgetnote{font-size:.76rem!important;color:#c6d4c9!important;margin-top:12px!important}
+.staycard{display:flex;flex-direction:column;gap:13px}.stayrow{display:flex;gap:14px;align-items:flex-start;padding-bottom:13px;border-bottom:1px solid var(--line)}.stayrow:last-child{border:0;padding-bottom:0}.stayicon{width:40px;height:40px;display:grid;place-items:center;background:var(--sage);border-radius:12px;flex-shrink:0}.stayrow b{font-size:.93rem}.stayrow p{font-size:.82rem;color:var(--muted);margin:3px 0 0}
+.spots{display:grid;grid-template-columns:repeat(3,1fr);gap:15px}.spot{min-height:190px;padding:21px;border-radius:20px;display:flex;flex-direction:column;justify-content:flex-end;color:white;background-size:cover;background-position:center;position:relative;overflow:hidden}.spot:before{content:"";position:absolute;inset:0;background:linear-gradient(0deg,#122820dd,transparent 85%)}.spot>*{position:relative}.spot span{font-size:.72rem;letter-spacing:1px;text-transform:uppercase;color:#e7c98e}.spot h3{font-family:Georgia,serif;font-size:1.35rem;font-weight:500;margin:4px 0}.spot p{font-size:.82rem;margin:0;color:#f0f1eb}
+.spot:nth-child(1){background-image:url('https://images.unsplash.com/photo-1470770841072-f978cf4d019e?auto=format&fit=crop&w=800&q=80')}.spot:nth-child(2){background-image:url('https://images.unsplash.com/photo-1441974231531-c6227db76b6e?auto=format&fit=crop&w=800&q=80')}.spot:nth-child(3){background-image:url('https://images.unsplash.com/photo-1500530855697-b586d89ba3ee?auto=format&fit=crop&w=800&q=80')}
+.foodgrid{display:grid;grid-template-columns:repeat(4,1fr);gap:12px}.food{padding:18px;background:var(--paper);border:1px solid var(--line);border-radius:16px}.food .emoji{font-size:1.5rem}.food b{display:block;margin:6px 0 2px}.food small{color:var(--muted)}
+.faq{display:grid;grid-template-columns:1fr 1fr;gap:12px}.faq details{padding:18px 20px;background:var(--paper);border:1px solid var(--line);border-radius:15px}.faq summary{font-weight:700;cursor:pointer;color:var(--pine)}.faq p{font-size:.88rem;color:var(--muted);margin:10px 0 0}
+footer{background:var(--pine);color:white;padding:35px 0;margin-top:10px}.foot{display:flex;justify-content:space-between;gap:20px;align-items:center}.foot p{margin:4px 0 0;color:#cbd8cf;font-size:.82rem}.foot a{color:#f0cd8b;font-size:.88rem}
+@media(max-width:800px){.navlinks{display:none}.hero{min-height:490px}.hero-content{padding:32px 25px}.quickfacts{grid-template-columns:1fr 1fr;margin-bottom:48px}.grid2,.budget{grid-template-columns:1fr}.timeline{grid-template-columns:1fr}.spots{grid-template-columns:1fr 1fr}.foodgrid{grid-template-columns:1fr 1fr}.section-head{align-items:flex-start;flex-direction:column}.faq{grid-template-columns:1fr}.foot{align-items:flex-start;flex-direction:column}}
+@media(max-width:460px){.hero{min-height:470px;border-radius:22px}.hero h1{font-size:3.1rem}.spots{grid-template-columns:1fr}.card{padding:20px}.fact{padding:15px}.navbtn{padding:9px 13px;font-size:.8rem}}
+@media print{nav,.hero-actions,.navbtn,button{display:none!important}body{background:white}.hero{min-height:300px;print-color-adjust:exact}.card,.fact,.day{break-inside:avoid}}
+</style>
+</head>
+<body>
+<div class="wrap">
+<nav>
+  <a class="brand" href="#">đi Đà Lạt<span>.</span></a>
+  <div class="navlinks"><a href="#chuanbi">Chuẩn bị</a><a href="#lichtrinh">Lịch trình</a><a href="#ngansach">Ngân sách</a><a href="#anuong">Ăn uống</a></div>
+  <a class="navbtn" href="#chuanbi">Lên kế hoạch ↗</a>
+</nav>
+
+<header class="hero">
+  <div class="hero-content">
+    <div class="eyebrow">Cẩm nang du lịch · Việt Nam</div>
+    <h1>Đà Lạt,<br>đi để dịu dàng.</h1>
+    <p>Một chiếc cẩm nang gọn gàng cho chuyến đi Đà Lạt: cần mang gì, đi đâu, ăn gì, dự trù bao nhiêu và những điều nên biết trước khi khởi hành.</p>
+    <div class="hero-actions"><a class="btn btn-light" href="#chuanbi">✦ Chuẩn bị chuyến đi</a><a class="btn btn-glass" href="#lichtrinh">Khám phá lịch trình ↓</a></div>
+  </div>
+</header>
+
+<div class="quickfacts">
+  <div class="fact"><span class="icon">🧥</span><strong>Thời tiết se lạnh</strong><small>Mang áo khoác, nhất là sáng sớm và tối.</small></div>
+  <div class="fact"><span class="icon">🗓️</span><strong>Thời lượng gợi ý</strong><small>3 ngày 2 đêm để đi thong thả.</small></div>
+  <div class="fact"><span class="icon">💳</span><strong>Ngân sách tham khảo</strong><small>Khoảng 2–4 triệu/người.</small></div>
+  <div class="fact"><span class="icon">🚗</span><strong>Di chuyển</strong><small>Xe khách, ô tô hoặc xe máy thuê.</small></div>
+</div>
+
+<section id="chuanbi">
+  <div class="section-head"><div><div class="kicker">Trước ngày khởi hành</div><h2>Checklist hành lý</h2></div><p>Tích vào từng mục khi đã chuẩn bị. Tiến độ được lưu trên thiết bị này để bạn mở lại và kiểm tra tiếp.</p></div>
+  <div class="grid2">
+    <div class="card">
+      <h3>🎒 Đồ dùng cần thiết</h3><p>Những món nên có trong mọi chuyến đi.</p>
+      <div class="check-progress"><div id="progress"></div></div><div class="progress-line"><span id="progressText">0/8 mục hoàn thành</span><button class="btn" style="padding:3px 0;background:none;color:#7a6250;font-size:.8rem" onclick="resetChecks()">Đặt lại</button></div>
+      <div class="checklist">
+        <label class="checkrow"><input type="checkbox" data-id="c1"><span><b>CCCD/giấy tờ tùy thân</b><small>Kiểm tra giấy tờ cần dùng khi nhận phòng, đi xe.</small></span></label>
+        <label class="checkrow"><input type="checkbox" data-id="c2"><span><b>Điện thoại, sạc và pin dự phòng</b><small>Tải sẵn vé, địa chỉ lưu trú và bản đồ cần thiết.</small></span></label>
+        <label class="checkrow"><input type="checkbox" data-id="c3"><span><b>Tiền mặt và thẻ/ngân hàng</b><small>Chuẩn bị một ít tiền lẻ; không mang quá nhiều tiền mặt.</small></span></label>
+        <label class="checkrow"><input type="checkbox" data-id="c4"><span><b>Áo khoác ấm</b><small>Ưu tiên áo dễ phối, đủ ấm khi đi tối hoặc săn mây.</small></span></label>
+        <label class="checkrow"><input type="checkbox" data-id="c5"><span><b>Giày đi bộ có độ bám</b><small>Đường dốc, bậc đá và lối đi có thể trơn khi mưa.</small></span></label>
+        <label class="checkrow"><input type="checkbox" data-id="c6"><span><b>Ô hoặc áo mưa gọn nhẹ</b><small>Thời tiết vùng cao có thể đổi nhanh.</small></span></label>
+        <label class="checkrow"><input type="checkbox" data-id="c7"><span><b>Đồ vệ sinh cá nhân, thuốc thường dùng</b><small>Chỉ mang thuốc phù hợp với bạn và dùng đúng hướng dẫn.</small></span></label>
+        <label class="checkrow"><input type="checkbox" data-id="c8"><span><b>Kem chống nắng, son dưỡng</b><small>Hữu ích khi ở ngoài trời lâu.</small></span></label>
+      </div>
+    </div>
+    <div class="card">
+      <h3>📌 Việc cần chốt trước</h3><p>Đặt trước những thứ quan trọng để tránh cập rập.</p>
+      <div class="checklist">
+        <label class="checkrow"><input type="checkbox" data-id="p1"><span><b>Chốt ngày đi và số người</b><small>Xem lịch học/làm, ngày lễ và thời gian di chuyển.</small></span></label>
+        <label class="checkrow"><input type="checkbox" data-id="p2"><span><b>Đặt vé khứ hồi</b><small>Kiểm tra giờ đi, giờ đến, điểm đón/trả và hành lý.</small></span></label>
+        <label class="checkrow"><input type="checkbox" data-id="p3"><span><b>Đặt chỗ ở, xác nhận giờ nhận phòng</b><small>Ưu tiên vị trí thuận tiện và đọc kỹ điều kiện hủy.</small></span></label>
+        <label class="checkrow"><input type="checkbox" data-id="p4"><span><b>Dự trù ngân sách</b><small>Chừa khoản dự phòng cho phát sinh.</small></span></label>
+        <label class="checkrow"><input type="checkbox" data-id="p5"><span><b>Lưu địa chỉ và số liên hệ</b><small>Chỗ ở, nhà xe, người đi cùng và thông tin đặt chỗ.</small></span></label>
+        <label class="checkrow"><input type="checkbox" data-id="p6"><span><b>Kiểm tra thời tiết sát ngày đi</b><small>Xem dự báo 1–3 ngày trước khi khởi hành.</small></span></label>
+        <label class="checkrow"><input type="checkbox" data-id="p7"><span><b>Kiểm tra giờ mở cửa và phí tham quan</b><small>Thông tin có thể thay đổi theo mùa hoặc từng địa điểm.</small></span></label>
+      </div>
+      <div class="note"><strong>Mẹo nhỏ:</strong> Nếu đi săn mây, hãy chuẩn bị áo ấm từ tối hôm trước, kiểm tra đường đi và chọn phương án di chuyển an toàn. Không nên cố đi khi sương mù dày hoặc đường trơn.</div>
+    </div>
+  </div>
+</section>
+
+<section id="lichtrinh">
+  <div class="section-head"><div><div class="kicker">Đi vừa đủ, vui vừa hay</div><h2>Lịch trình gợi ý 3N2Đ</h2></div><p>Lịch trình mẫu có thể đổi theo giờ xe, nơi lưu trú, thời tiết và sức khỏe của cả nhóm. Tránh nhồi quá nhiều điểm trong một ngày.</p></div>
+  <div class="timeline">
+    <article class="day"><div class="daytop"><small>Ngày 01 · Làm quen</small><h3>Phố, hồ & cà phê</h3></div><div class="daybody">
+      <div class="stop"><span class="time">SÁNG</span><div><b>Đến Đà Lạt · gửi hành lý</b><p>Ăn sáng, gửi đồ nếu chưa đến giờ nhận phòng.</p></div></div>
+      <div class="stop"><span class="time">TRƯA</span><div><b>Nhận phòng · ăn trưa</b><p>Nghỉ ngơi, chọn quán gần chỗ ở để tiết kiệm thời gian.</p></div></div>
+      <div class="stop"><span class="time">CHIỀU</span><div><b>Hồ Xuân Hương · quảng trường</b><p>Tản bộ, chụp ảnh và ngắm trung tâm thành phố.</p></div></div>
+      <div class="stop"><span class="time">TỐI</span><div><b>Chợ đêm Đà Lạt</b><p>Ăn vặt, uống đồ nóng; chú ý giữ đồ cá nhân ở nơi đông người.</p></div></div>
+    </div></article>
+    <article class="day"><div class="daytop"><small>Ngày 02 · Thiên nhiên</small><h3>Rừng thông & ngoại ô</h3></div><div class="daybody">
+      <div class="stop"><span class="time">SÁNG</span><div><b>Đồi chè Cầu Đất hoặc săn mây</b><p>Đi sớm nếu thời tiết thuận lợi; kiểm tra đường và chi phí trước.</p></div></div>
+      <div class="stop"><span class="time">TRƯA</span><div><b>Ăn trưa · nghỉ chân</b><p>Chọn điểm ăn trên tuyến đường để tránh di chuyển vòng xa.</p></div></div>
+      <div class="stop"><span class="time">CHIỀU</span><div><b>Thác / vườn hoa / điểm tham quan</b><p>Chọn một điểm phù hợp sở thích thay vì chạy nhiều nơi.</p></div></div>
+      <div class="stop"><span class="time">TỐI</span><div><b>Lẩu gà lá é hoặc món nóng</b><p>Đặt bàn trước nếu đi cuối tuần hoặc nhóm đông.</p></div></div>
+    </div></article>
+    <article class="day"><div class="daytop"><small>Ngày 03 · Thong thả</small><h3>Ăn ngon & trở về</h3></div><div class="daybody">
+      <div class="stop"><span class="time">SÁNG</span><div><b>Cà phê · ăn sáng</b><p>Chọn quán gần nơi lưu trú, dành thời gian nghỉ ngơi.</p></div></div>
+      <div class="stop"><span class="time">TRƯA</span><div><b>Mua đặc sản vừa đủ</b><p>Tham khảo giá, hạn sử dụng và cách bảo quản.</p></div></div>
+      <div class="stop"><span class="time">CHIỀU</span><div><b>Trả phòng · ra bến xe</b><p>Chừa thời gian dự phòng cho giao thông và lấy hành lý.</p></div></div>
+      <div class="stop"><span class="time">TỐI</span><div><b>Về nhà an toàn</b><p>Kiểm tra đủ hành lý, giấy tờ và đồ sạc trước khi rời đi.</p></div></div>
+    </div></article>
+  </div>
+  <div class="note">Lưu ý: Đây là lịch trình tham khảo, không phải thông tin xác nhận giờ mở cửa hay giá vé. Hãy kiểm tra thông tin mới nhất từ từng địa điểm trước khi đi.</div>
+</section>
+
+<section id="ngansach">
+  <div class="section-head"><div><div class="kicker">Chi tiêu có kế hoạch</div><h2>Dự trù ngân sách</h2></div><p>Ví dụ cho một người trong chuyến 3 ngày 2 đêm, đi nhóm và chia sẻ phòng/di chuyển. Giá thực tế thay đổi theo mùa, điểm xuất phát và tiêu chuẩn dịch vụ.</p></div>
+  <div class="budget">
+    <div class="budgetbox"><h3>Ước tính chi phí</h3><p>Mức tham khảo mỗi người · VNĐ</p>
+      <div class="budgetrows">
+        <div class="budgetrow"><span>Vé xe khứ hồi</span><span>400.000–800.000đ</span></div>
+        <div class="budgetrow"><span>Lưu trú 2 đêm (chia phòng)</span><span>400.000–900.000đ</span></div>
+        <div class="budgetrow"><span>Ăn uống 3 ngày</span><span>450.000–750.000đ</span></div>
+        <div class="budgetrow"><span>Di chuyển tại Đà Lạt</span><span>250.000–500.000đ</span></div>
+        <div class="budgetrow"><span>Vé tham quan / cà phê</span><span>200.000–500.000đ</span></div>
+        <div class="budgetrow"><span>Dự phòng</span><span>200.000–400.000đ</span></div>
+      </div>
+      <div class="budgettotal"><span>Tổng tham khảo</span><strong>1,9–3,85 triệu</strong></div>
+      <p class="budgetnote">Chưa tính mua sắm lớn hoặc dịch vụ cao cấp. Đi dịp lễ/cuối tuần có thể tốn hơn.</p>
+    </div>
+    <div class="card staycard">
+      <h3>💡 Cách tiết kiệm mà vẫn thoải mái</h3>
+      <div class="stayrow"><div class="stayicon">🚌</div><div><b>Đặt vé sớm, chọn giờ hợp lý</b><p>So sánh điểm đón/trả, thời gian chạy và chính sách đổi vé — đừng chỉ nhìn giá.</p></div></div>
+      <div class="stayrow"><div class="stayicon">🛏️</div><div><b>Ở gần tuyến tham quan chính</b><p>Phòng rẻ nhưng quá xa có thể khiến tổng tiền xe tăng lên.</p></div></div>
+      <div class="stayrow"><div class="stayicon">🗺️</div><div><b>Gom điểm theo khu vực</b><p>Chọn 2–3 điểm gần nhau mỗi buổi để giảm thời gian và chi phí di chuyển.</p></div></div>
+      <div class="stayrow"><div class="stayicon">💰</div><div><b>Chia quỹ rõ ràng</b><p>Tách tiền phòng, xe, ăn uống và quỹ dự phòng; thống nhất cách chia trước chuyến đi.</p></div></div>
+      <div class="note"><strong>Quy tắc an toàn:</strong> Nếu thuê xe máy, chỉ lái khi đủ điều kiện và giấy phép phù hợp; đội mũ bảo hiểm đạt chuẩn, không lái khi mệt hoặc trời mưa/sương mù dày.</div>
+    </div>
+  </div>
+</section>
+
+<section id="anuong">
+  <div class="section-head"><div><div class="kicker">Ăn gì ở thành phố sương</div><h2>Món nên thử</h2></div><p>Danh sách gợi ý để bạn lên kế hoạch ăn uống; hỏi giá trước khi gọi món và kiểm tra giờ bán nếu đi vào sáng sớm hoặc tối muộn.</p></div>
+  <div class="foodgrid">
+    <div class="food"><div class="emoji">🥘</div><b>Lẩu gà lá é</b><small>Hợp cho bữa tối, đi nhóm.</small></div>
+    <div class="food"><div class="emoji">🥖</div><b>Bánh mì xíu mại</b><small>Món sáng nóng hổi, dễ ăn.</small></div>
+    <div class="food"><div class="emoji">🍕</div><b>Bánh tráng nướng</b><small>Món ăn vặt phổ biến buổi tối.</small></div>
+    <div class="food"><div class="emoji">🥛</div><b>Sữa đậu nành nóng</b><small>Thức uống ấm khi dạo phố.</small></div>
+    <div class="food"><div class="emoji">🍓</div><b>Dâu tây / nông sản</b><small>Hỏi nguồn gốc và giá theo cân.</small></div>
+    <div class="food"><div class="emoji">🍲</div><b>Lẩu rau / đồ nướng</b><small>Chọn quán phù hợp ngân sách.</small></div>
+    <div class="food"><div class="emoji">☕</div><b>Cà phê Đà Lạt</b><small>Ưu tiên quán theo tuyến tham quan.</small></div>
+    <div class="food"><div class="emoji">🍠</div><b>Khoai lang nướng</b><small>Món ăn vặt hợp trời se lạnh.</small></div>
+  </div>
+</section>
+
+<section>
+  <div class="section-head"><div><div class="kicker">Chọn điểm theo sở thích</div><h2>Đà Lạt có gì hay?</h2></div><p>Gợi ý chủ đề cho chuyến đi. Hãy kiểm tra tình trạng hoạt động, phí vào cửa và điều kiện đường đi trước khi khởi hành.</p></div>
+  <div class="spots">
+    <article class="spot"><span>01 · Trung tâm</span><h3>Hồ & phố</h3><p>Đi bộ, ăn vặt, chụp ảnh và ngắm nhịp sống thành phố.</p></article>
+    <article class="spot"><span>02 · Thiên nhiên</span><h3>Rừng thông</h3><p>Không khí trong lành; đi theo lối được phép và giữ gìn môi trường.</p></article>
+    <article class="spot"><span>03 · Ngoại ô</span><h3>Đồi & nông trại</h3><p>Ngắm cảnh, cà phê và tìm hiểu nông sản địa phương.</p></article>
+  </div>
+</section>
+
+<section>
+  <div class="section-head"><div><div class="kicker">Đọc trước khi đi</div><h2>Những câu hỏi thường gặp</h2></div></div>
+  <div class="faq">
+    <details><summary>Đi Đà Lạt mùa nào đẹp?</summary><p>Mỗi mùa có nét riêng. Thời tiết thay đổi theo thời điểm, nên xem dự báo sát ngày đi và chuẩn bị áo khoác, đồ chống mưa. Không nên đặt kỳ vọng chắc chắn sẽ săn được mây hay thấy hoa nở.</p></details>
+    <details><summary>Nên mang bao nhiêu quần áo?</summary><p>Với 3 ngày 2 đêm, có thể chuẩn bị 2–3 bộ mặc ban ngày, một bộ ấm cho buổi tối, đồ ngủ và một bộ dự phòng nếu dễ gặp mưa. Điều chỉnh theo lịch trình cá nhân.</p></details>
+    <details><summary>Có cần đặt phòng và vé trước không?</summary><p>Nên đặt trước, đặc biệt vào cuối tuần, kỳ nghỉ và mùa cao điểm. Đọc kỹ giờ nhận/trả phòng, phụ phí, điều kiện hủy và giữ lại xác nhận đặt chỗ.</p></details>
+    <details><summary>Làm sao để di chuyển an toàn?</summary><p>Ưu tiên phương tiện phù hợp kinh nghiệm và điều kiện đường. Đường đèo có thể dốc, trơn hoặc có sương mù; không lái xe khi mệt, thiếu ngủ hoặc thời tiết xấu.</p></details>
+    <details><summary>Có nên lên lịch kín hết các điểm?</summary><p>Không cần. Hãy chọn vài điểm ưu tiên mỗi ngày, gom theo khu vực và để thời gian nghỉ. Điều này giúp chuyến đi thư thả và giảm chi phí phát sinh.</p></details>
+    <details><summary>Trước khi rời khách sạn cần kiểm tra gì?</summary><p>Kiểm tra điện thoại, ví, giấy tờ, sạc, đồ trong phòng tắm và dưới gầm giường; xác nhận đã thanh toán, trả phòng đúng giờ và có đủ thời gian ra điểm đón.</p></details>
+  </div>
+</section>
+<footer><div class="wrap foot"><div><div class="brand" style="color:white">đi Đà Lạt<span>.</span></div><p>Một chuyến đi đẹp bắt đầu từ sự chuẩn bị vừa đủ.</p></div><a href="#" onclick="window.print();return false;">In / lưu cẩm nang PDF ↗</a></div></footer>
+</div>
+<script>
+const boxes=[...document.querySelectorAll('input[type="checkbox"][data-id]')];
+function updateProgress(){const main=boxes.filter(b=>b.dataset.id.startsWith('c'));const done=main.filter(b=>b.checked).length;document.getElementById('progress').style.width=(done/main.length*100)+'%';document.getElementById('progressText').textContent=`${done}/${main.length} mục hoàn thành`; }
+boxes.forEach(b=>{const key='dalat-check-'+b.dataset.id;b.checked=localStorage.getItem(key)==='1';b.addEventListener('change',()=>{localStorage.setItem(key,b.checked?'1':'0');updateProgress()})});
+function resetChecks(){boxes.forEach(b=>{b.checked=false;localStorage.removeItem('dalat-check-'+b.dataset.id)});updateProgress()}
+updateProgress();
+</script>
+</body>
+</html>
